@@ -13,19 +13,19 @@ cohorts:
     content: cohorts/2024
     legacy: true
 description: |
-  LLM Zoomcamp is a free, hands-on course on building real-world applications with Large Language Models. You use hosted LLMs to build, evaluate, and monitor production-style RAG systems, working through agentic RAG, vector search, orchestration, evaluation, and monitoring before finishing with a capstone project.
+  LLM Zoomcamp is a free course on building applications with large language models. You use hosted LLMs to build RAG systems and agents. You work through vector search, agentic RAG, and orchestration, then evaluation and monitoring.
 
-  LLMs themselves are treated as black boxes: the course is for people who want to build with LLMs rather than train them. Each cohort runs once a year and lasts about ten weeks, and all materials stay available for self-paced study in between.
-outcome: Build, evaluate, and monitor production-style LLM applications.
+  You use LLMs through their APIs and don't train them. Each cohort runs once a year: about six weeks of modules, then a final project with up to three submission attempts. The 2026 cohort ran from 8 June to 17 September, and the materials stay open between cohorts.
+outcome: Build, evaluate, and monitor production LLM applications.
 starting_point: You want to turn questions over your own documents into a working application.
 prerequisites: You can write Python and use the command line, with some Docker familiarity. You don't need prior ML or LLM experience.
 progression:
-  - heading: I have documents and questions, but no working application
-    description: I want an LLM to answer from my own data instead of relying on a generic chat interface.
-  - heading: I connect retrieval, generation, and evaluation
-    description: I build RAG and agentic workflows, then measure, improve, and monitor how they perform.
-  - heading: I ship a production-style LLM application
-    description: I turn a real dataset into an evaluated and monitored application that other people can use.
+  - heading: Start with documents and questions about them
+    description: You have documents and want an LLM to answer questions from your own data.
+  - heading: Practice retrieval, generation and evaluation
+    description: You build a RAG application and an agent, then measure how well they answer and monitor them.
+  - heading: Finish with an evaluated and monitored LLM application
+    description: You build an application that other people can use, with a real dataset, evaluation, and monitoring.
 urls:
   repository: https://github.com/DataTalksClub/llm-zoomcamp
   docs: https://datatalks.club/docs/courses/llm-zoomcamp/
@@ -40,3 +40,30 @@ instructors:
   - name: Timur Kamaliev
     url: https://www.linkedin.com/in/timurkamaliev/
 weekly_commitment: Free. Plan for about 10 hours a week during the cohort.
+syllabus:
+  - title: "Module 1: Agentic RAG"
+    slug: 01-agentic-rag
+    summary: "Build an agentic RAG assistant over a course FAQ dataset, from ingestion and search to prompting."
+  - title: "Module 2: Vector Search"
+    slug: 02-vector-search
+    summary: "Create embeddings and compare vector-search approaches, then connect vector retrieval to RAG."
+  - title: "Module 3: Orchestration"
+    slug: 03-orchestration
+    summary: "Orchestrate context, RAG, and single- and multi-agent workflows with Kestra."
+  - title: "Workshop: Data Ingestion"
+    summary: "Build dlt pipelines to ingest and analyze LLM traces."
+  - title: "Module 4: Evaluation"
+    slug: 04-evaluation
+    summary: "Generate ground truth and evaluate search, RAG answers, and agents with practical metrics."
+  - title: "Module 5: Monitoring"
+    slug: 05-monitoring
+    summary: "Capture application metrics and feedback in PostgreSQL and inspect them in a dashboard."
+  - title: "Module 6: Best Practices"
+    slug: 06-best-practices
+    summary: "Improve retrieval with hybrid search, reranking, and LangChain-based workflows."
+  - title: "Module 7: End-to-End Project"
+    slug: 07-project-example
+    summary: "Assemble and evaluate an end-to-end RAG application with an interface, monitoring, and containers."
+  - title: "Capstone Project"
+    project: project1
+    summary: "Ship a complete end-to-end project of your choice from scratch."
